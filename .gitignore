@@ -1,0 +1,19 @@
+# Fichiers de données (volumineux)
+*.gpkg
+*.7z
+*.zip
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+.env/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
